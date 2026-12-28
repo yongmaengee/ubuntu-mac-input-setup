@@ -74,4 +74,5 @@ cd ~/toshy && ./setup_toshy.py uninstall
 - 세 손가락 쓸기 제스처는 드래그와 겹치므로 비워 둔다.
 - `3fd-config.json`의 `dragEndDelay`(800ms)는 손을 뗀 뒤 드래그를 유지하는 시간이다. 설치 후에는 `/etc/linux-3-finger-drag/3fd-config.json`에서 바꾼다.
 - Toshy를 쓰면 터미널에서 Alt+C는 복사이고, 실행 중단은 실제 Ctrl+C다.
-- `3fd-config.json`은 linux-3-finger-drag(MIT, Martin Reid)의 기본 설정 파일이다.
+- `3fd-config.json`은 linux-3-finger-drag(MIT, Martin Reid)의 기본 설정 파일에서 `dragEndDelay`만 바꾼 것이다.
+- 드래그가 안 될 때는 `sudo bash diagnose-drag.sh`로 입력 기록을 남길 수 있다. 아무것도 바꾸지 않는다.
