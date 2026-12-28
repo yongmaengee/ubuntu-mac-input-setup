@@ -1,0 +1,18 @@
+[Unit]
+Description=Three-finger drag for Apple Magic Trackpad
+# 트랙패드가 꽂혀 있지 않으면 시작하지 않는다 (실패로 치지 않음).
+ConditionPathExists=/dev/input/magic-trackpad
+StartLimitIntervalSec=0
+
+[Service]
+Type=exec
+ExecStartPre=/sbin/modprobe uinput
+ExecStart=/usr/local/bin/linux-3-finger-drag --device /dev/input/magic-trackpad
+# 설정 파일: /etc/linux-3-finger-drag/3fd-config.json
+Environment=XDG_CONFIG_HOME=/etc
+# --device 로 지정하면 케이블을 뽑을 때 프로그램이 종료되므로 다시 띄운다.
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target

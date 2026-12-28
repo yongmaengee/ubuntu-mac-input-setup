@@ -1,0 +1,3 @@
+# Apple Magic Trackpad (USB-C, 05ac:0324)의 멀티터치 인터페이스(1번)에
+# 바뀌지 않는 이름 /dev/input/magic-trackpad 를 붙이고, 꽂힐 때 드래그 서비스를 시작한다.
+ACTION=="add|change", SUBSYSTEM=="input", KERNEL=="event*", ENV{ID_VENDOR_ID}=="05ac", ENV{ID_MODEL_ID}=="0324", ENV{ID_USB_INTERFACE_NUM}=="01", SYMLINK+="input/magic-trackpad", TAG+="systemd", ENV{SYSTEMD_WANTS}+="three-finger-drag.service"
