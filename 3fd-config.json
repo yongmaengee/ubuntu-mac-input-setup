@@ -1,6 +1,6 @@
 {
     "acceleration": 1.0,
-    "dragEndDelay": 0,
+    "dragEndDelay": 800,
     "logFile": "stdout",
     "logLevel": "info",
     "entryDebounce": 50,

@@ -72,5 +72,6 @@ cd ~/toshy && ./setup_toshy.py uninstall
 - 드래그 프로그램은 `ae22def` 버전으로 고정해 빌드한다. 이 버전에서만 동작을 확인했다.
 - 드래그 서비스는 root로 실행된다. 사용자 계정을 `input` 그룹에 넣지 않기 위해서다.
 - 세 손가락 쓸기 제스처는 드래그와 겹치므로 비워 둔다.
+- `3fd-config.json`의 `dragEndDelay`(800ms)는 손을 뗀 뒤 드래그를 유지하는 시간이다. 설치 후에는 `/etc/linux-3-finger-drag/3fd-config.json`에서 바꾼다.
 - Toshy를 쓰면 터미널에서 Alt+C는 복사이고, 실행 중단은 실제 Ctrl+C다.
 - `3fd-config.json`은 linux-3-finger-drag(MIT, Martin Reid)의 기본 설정 파일이다.
